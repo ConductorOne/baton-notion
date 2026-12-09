@@ -2,7 +2,7 @@
 
 `baton-notion` is a connector for [Notion](https://www.notion.com) built using the [Baton SDK](https://github.com/conductorone/baton-sdk). It communicates with the [Notion SCIM 2.0 API](https://www.notion.com/help/provision-users-and-groups-with-scim) to sync workspace users, groups, and roles, and to provision accounts and role assignments.
 
-Check out [Baton](https://github.com/conductorone/baton) to learn more about the project in general.
+Check out [Baton](https://github.com/conductorone/baton-sdk) to learn more about the project in general.
 
 # Getting Started
 
@@ -32,7 +32,7 @@ docker run --rm -v $(pwd):/out \
 ## source
 
 ```
-go install github.com/conductorone/baton/cmd/baton@main
+git clone --depth 1 https://github.com/ConductorOne/baton-sdk && (cd baton-sdk && go install ./cmd/baton)
 go install github.com/conductorone/baton-notion/cmd/baton-notion@main
 
 baton-notion --scim-token <scim-token>
